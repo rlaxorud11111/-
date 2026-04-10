@@ -1,0 +1,5 @@
+<svg width="160" height="32" viewBox="0 0 160 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="32" height="32" rx="8" fill="#0F172A"/>
+  <path d="M10 16C10 13.7909 11.7909 12 14 12H18C20.2091 12 22 13.7909 22 16C22 18.2091 20.2091 20 18 20H14C11.7909 20 10 21.7909 10 24" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <text x="42" y="21" fill="#020617" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="1">BLACKSOLE</text>
+</svg>
